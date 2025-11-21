@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animated Contact Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="wrapper">
+    <form id="contactForm" class="form">
+        <h2>Contact Us</h2>
+
+        <!-- Name -->
+        <div class="input-group">
+            <input type="text" id="name" required>
+            <label>Name</label>
+            <small class="error"></small>
+        </div>
+
+        <!-- Email -->
+        <div class="input-group">
+            <input type="text" id="email" required>
+            <label>Email</label>
+            <small class="error"></small>
+        </div>
+
+        <!-- Message -->
+        <div class="input-group">
+            <textarea id="message" required></textarea>
+            <label>Message</label>
+            <small class="error"></small>
+        </div>
+
+        <button type="submit" class="btn">Submit</button>
+
+        <p id="success"></p>
+    </form>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

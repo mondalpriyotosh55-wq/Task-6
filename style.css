@@ -1,0 +1,121 @@
+/* ==== GLOBAL ==== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Poppins, sans-serif;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: radial-gradient(circle at top, #1e3c72, #000428);
+}
+
+
+/* ==== WRAPPER ==== */
+.wrapper {
+    width: 420px;
+    padding: 30px;
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.18);
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.25);
+    backdrop-filter: blur(14px);
+    animation: fadeIn 0.8s ease-in-out;
+}
+
+
+/* Fade In Animation */
+@keyframes fadeIn {
+    from {opacity: 0; transform: translateY(-20px);}
+    to {opacity: 1; transform: translateY(0);}
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 18px;
+    color: #fff;
+    font-weight: 600;
+}
+
+/* ==== INPUT GROUP ==== */
+.input-group {
+    position: relative;
+    margin-bottom: 25px;
+}
+
+.input-group input,
+.input-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-bottom: 2px solid #ddd;
+    background: transparent;
+    color: #fff;
+    font-size: 16px;
+    outline: none;
+    resize: none;
+    transition: 0.3s ease;
+}
+
+.input-group input:focus,
+.input-group textarea:focus {
+    border-bottom: 2px solid #fff;
+}
+
+/* Floating Label Effect */
+.input-group label {
+    position: absolute;
+    left: 0;
+    top: 12px;
+    color: #eee;
+    pointer-events: none;
+    transition: 0.3s ease;
+}
+
+.input-group input:focus + label,
+.input-group input:not(:placeholder-shown) + label,
+.input-group textarea:focus + label,
+.input-group textarea:not(:placeholder-shown) + label {
+    top: -14px;
+    font-size: 13px;
+    color: #fff;
+}
+
+/* ==== BUTTON ==== */
+.btn {
+    width: 100%;
+    padding: 12px;
+    background: #fff;
+    color: #333;
+    border: none;
+    cursor: pointer;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.btn:hover {
+    background: #00eaff;
+    color: #000;
+    transform: scale(1.05);
+}
+
+/* ==== ERROR & SUCCESS ==== */
+.error {
+    color: #ff4d4d;
+    font-size: 13px;
+    margin-top: 3px;
+    display: block;
+}
+
+#success {
+    margin-top: 10px;
+    text-align: center;
+    color: #00ffb7;
+    font-weight: bold;
+    font-size: 16px;
+}
